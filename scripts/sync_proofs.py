@@ -53,6 +53,14 @@ PROOFS = [
         "kind": "Open OEIS conjectures (R. J. Mathar, 2014)",
         "summary": "Derives the closed form a(n+1) = n(2n+1)((2n-1)!!)^2 from the even exponential generating function (2-x^2)/(2*sqrt(1-x^2)) and proves both conjectured recurrences.",
     },
+    {
+        "id": "oeis-a071722",
+        "title": "OEIS A071722 — Mathar's Catalan Generating Function Recurrence",
+        "source": "https://oeis.org/A071722",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25096",
+        "kind": "Open OEIS conjecture (R. J. Mathar, 2013)",
+        "summary": "Proves 2(n+3)a(n) + 4(-3n-4)a(n-1) + (17n-9)a(n-2) + 2(-2n+5)a(n-3) = 0 for all n >= 3 via the radical ODE for (1 + x^2 C(x)^2) C(x)^3.",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova
