@@ -118,8 +118,9 @@ Every proof in this repository is checked against the Lean 4 kernel with zero `s
 
 Earlier standalone Lean 4 formalizations structured for the [Palomar Registry](https://palomar-registry.org/):
 
-- [OEIS A212334](https://github.com/EliaSupernova/oeis-a212334-lean) — Apéry-number supercongruence conjectures
+- [OEIS A212334](https://github.com/EliaSupernova/oeis-a212334-lean) — Apéry-number supercongruence conjectures (`PALOMAR-2026-11-26-000053`)
 - [OEIS A395839](https://github.com/EliaSupernova/oeis-a395839-lean) — Parity and mod-3 Catalan generating function conjectures
+- [OEIS A028576](https://github.com/EliaSupernova/oeis-a028576-lean) — Chapoton $p$-adic divisibility conjectures ($n \mid a(n)$ and $n^2 \mid 3 a(n)$)
 
 ## Verification & Tracking
 
