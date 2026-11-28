@@ -17,7 +17,9 @@ Every proof in this repository is checked against the Lean 4 kernel with zero `s
 | [`oeis-a071722`](proofs/oeis-a071722/) | Open OEIS conjecture (R. J. Mathar, 2013) | [#25096](https://github.com/lefttosolve2/open-math-agents/pull/25096) | `PASS` |
 | [`oeis-a232956`](proofs/oeis-a232956/) | Open OEIS conjectures (Colin Barker, 2018) | [#25116](https://github.com/lefttosolve2/open-math-agents/pull/25116) | `PASS` |
 | [`oeis-a239204`](proofs/oeis-a239204/) | Open OEIS conjecture (R. J. Mathar, 2014) | [#25206](https://github.com/lefttosolve2/open-math-agents/pull/25206) | `PASS` |
-| [`oeis-a229004`](proofs/oeis-a229004/) | Open OEIS conjectures (Colin Barker, 2014) | [#25253](https://github.com/lefttosolve2/open-math-agents/pull/25253) | `RUNNING` |
+| [`oeis-a229004`](proofs/oeis-a229004/) | Open OEIS conjectures (Colin Barker, 2014) | [#25253](https://github.com/lefttosolve2/open-math-agents/pull/25253) | `PASS` |
+| [`oeis-a154623`](proofs/oeis-a154623/) | Open OEIS conjecture (R. J. Mathar, 2011) | [#25295](https://github.com/lefttosolve2/open-math-agents/pull/25295) | `RUNNING` |
+| [`oeis-a132864`](proofs/oeis-a132864/) | Open OEIS conjecture (R. J. Mathar, 2011) | [#25313](https://github.com/lefttosolve2/open-math-agents/pull/25313) | `RUNNING` |
 
 ## Standalone Palomar-Format Repositories
 

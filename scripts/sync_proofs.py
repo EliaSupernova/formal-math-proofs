@@ -85,6 +85,22 @@ PROOFS = [
         "kind": "Open OEIS conjectures (Colin Barker, 2014)",
         "summary": "Proves Touchard's congruence mod 3 for Nat.bell, establishes period 13 with zero residues {4, 8, 9, 11}, and deduces both the order-5 recurrence and rational generating function.",
     },
+    {
+        "id": "oeis-a154623",
+        "title": "OEIS A154623 — Mathar's Catalan Substitution Recurrence",
+        "source": "https://oeis.org/A154623",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25295",
+        "kind": "Open OEIS conjecture (R. J. Mathar, 2011)",
+        "summary": "Proves n*a(n) + 2*(8-7n)*a(n-1) + 45*(n-2)*a(n-2) = 0 for all n >= 2 via the first-order power-series ODE for 1 + (x/(1-5x)) c(x/(1-5x)).",
+    },
+    {
+        "id": "oeis-a132864",
+        "title": "OEIS A132864 — Mathar's Recurrence for 1/(1 - 4x c(5x))",
+        "source": "https://oeis.org/A132864",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25313",
+        "kind": "Open OEIS conjecture (R. J. Mathar, 2011)",
+        "summary": "Proves n*a(n) + 2*(15-2n)*a(n-1) + 160*(3-2n)*a(n-2) = 0 for all n >= 2 by rationalizing G*(3+2S) = 5 and extracting coefficients from the resulting ODE.",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova
