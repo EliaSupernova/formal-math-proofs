@@ -61,6 +61,14 @@ PROOFS = [
         "kind": "Open OEIS conjecture (R. J. Mathar, 2013)",
         "summary": "Proves 2(n+3)a(n) + 4(-3n-4)a(n-1) + (17n-9)a(n-2) + 2(-2n+5)a(n-3) = 0 for all n >= 3 via the radical ODE for (1 + x^2 C(x)^2) C(x)^3.",
     },
+    {
+        "id": "oeis-a232956",
+        "title": "OEIS A232956 — Transfer Matrix, Generating Function, and Closed Forms",
+        "source": "https://oeis.org/A232956",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25116",
+        "kind": "Open OEIS conjectures (Colin Barker, 2018)",
+        "summary": "Proves the order-2 recurrence a(n) = 5 a(n-1) + 6 a(n-2), rational generating function x(4+x)/((1+x)(1-6x)), and even/odd closed forms via a 2x2 transfer matrix over Fin 2 x Fin n arrays.",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova
