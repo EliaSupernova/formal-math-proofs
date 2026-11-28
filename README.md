@@ -4,7 +4,7 @@ Machine-checked Lean 4 / Mathlib proofs of open conjectures and recurrences from
 
 Every proof in this repository is checked against the Lean 4 kernel with zero `sorry`, no custom axioms, and no `native_decide` — depending strictly on Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
-## Verified Proofs (105 submitted, 87 CI green)
+## Verified Proofs (105 submitted, 103 CI green)
 
 | Problem | Reference | Left to Solve PR | CI |
 | :--- | :--- | :--- | :--- |
@@ -95,24 +95,24 @@ Every proof in this repository is checked against the Lean 4 kernel with zero `s
 | [`oeis-a162475`](proofs/oeis-a162475/) | [A162475](https://oeis.org/A162475) | [#26228](https://github.com/lefttosolve2/open-math-agents/pull/26228) | `PASS` |
 | [`oeis-a165203`](proofs/oeis-a165203/) | [A165203](https://oeis.org/A165203) | [#26235](https://github.com/lefttosolve2/open-math-agents/pull/26235) | `PASS` |
 | [`oeis-a244886`](proofs/oeis-a244886/) | [A244886](https://oeis.org/A244886) | [#26242](https://github.com/lefttosolve2/open-math-agents/pull/26242) | `PASS` |
-| [`oeis-a136304`](proofs/oeis-a136304/) | [A136304](https://oeis.org/A136304) | [#26246](https://github.com/lefttosolve2/open-math-agents/pull/26246) | `RUNNING` |
-| [`oeis-a138164`](proofs/oeis-a138164/) | [A138164](https://oeis.org/A138164) | [#26250](https://github.com/lefttosolve2/open-math-agents/pull/26250) | `RUNNING` |
+| [`oeis-a136304`](proofs/oeis-a136304/) | [A136304](https://oeis.org/A136304) | [#26246](https://github.com/lefttosolve2/open-math-agents/pull/26246) | `PASS` |
+| [`oeis-a138164`](proofs/oeis-a138164/) | [A138164](https://oeis.org/A138164) | [#26250](https://github.com/lefttosolve2/open-math-agents/pull/26250) | `PASS` |
 | [`oeis-a139376`](proofs/oeis-a139376/) | [A139376](https://oeis.org/A139376) | [#26251](https://github.com/lefttosolve2/open-math-agents/pull/26251) | `PASS` |
-| [`oeis-a160906`](proofs/oeis-a160906/) | [A160906](https://oeis.org/A160906) | [#26256](https://github.com/lefttosolve2/open-math-agents/pull/26256) | `RUNNING` |
-| [`oeis-a110508`](proofs/oeis-a110508/) | [A110508](https://oeis.org/A110508) | [#26258](https://github.com/lefttosolve2/open-math-agents/pull/26258) | `RUNNING` |
+| [`oeis-a160906`](proofs/oeis-a160906/) | [A160906](https://oeis.org/A160906) | [#26256](https://github.com/lefttosolve2/open-math-agents/pull/26256) | `PASS` |
+| [`oeis-a110508`](proofs/oeis-a110508/) | [A110508](https://oeis.org/A110508) | [#26258](https://github.com/lefttosolve2/open-math-agents/pull/26258) | `PASS` |
 | [`oeis-a034444`](proofs/oeis-a034444/) | [A034444](https://oeis.org/A034444) | [#26260](https://github.com/lefttosolve2/open-math-agents/pull/26260) | `RUNNING` |
-| [`oeis-a028576`](proofs/oeis-a028576/) | [A028576](https://oeis.org/A028576) | [#26264](https://github.com/lefttosolve2/open-math-agents/pull/26264) | `RUNNING` |
-| [`oeis-a218045`](proofs/oeis-a218045/) | [A218045](https://oeis.org/A218045) | [#26266](https://github.com/lefttosolve2/open-math-agents/pull/26266) | `RUNNING` |
-| [`oeis-a280258`](proofs/oeis-a280258/) | [A280258](https://oeis.org/A280258) | [#26272](https://github.com/lefttosolve2/open-math-agents/pull/26272) | `RUNNING` |
-| [`oeis-a116387`](proofs/oeis-a116387/) | [A116387](https://oeis.org/A116387) | [#26273](https://github.com/lefttosolve2/open-math-agents/pull/26273) | `RUNNING` |
-| [`oeis-a127275`](proofs/oeis-a127275/) | [A127275](https://oeis.org/A127275) | [#26277](https://github.com/lefttosolve2/open-math-agents/pull/26277) | `RUNNING` |
-| [`oeis-a132364`](proofs/oeis-a132364/) | [A132364](https://oeis.org/A132364) | [#26281](https://github.com/lefttosolve2/open-math-agents/pull/26281) | `RUNNING` |
-| [`oeis-a085387`](proofs/oeis-a085387/) | [A085387](https://oeis.org/A085387) | [#26284](https://github.com/lefttosolve2/open-math-agents/pull/26284) | `RUNNING` |
-| [`oeis-a116388`](proofs/oeis-a116388/) | [A116388](https://oeis.org/A116388) | [#26289](https://github.com/lefttosolve2/open-math-agents/pull/26289) | `RUNNING` |
-| [`oeis-a247170`](proofs/oeis-a247170/) | [A247170](https://oeis.org/A247170) | [#26292](https://github.com/lefttosolve2/open-math-agents/pull/26292) | `RUNNING` |
-| [`oeis-a135582`](proofs/oeis-a135582/) | [A135582](https://oeis.org/A135582) | [#26295](https://github.com/lefttosolve2/open-math-agents/pull/26295) | `RUNNING` |
-| [`oeis-a247471`](proofs/oeis-a247471/) | [A247471](https://oeis.org/A247471) | [#26299](https://github.com/lefttosolve2/open-math-agents/pull/26299) | `RUNNING` |
-| [`oeis-a278023`](proofs/oeis-a278023/) | [A278023](https://oeis.org/A278023) | [#26307](https://github.com/lefttosolve2/open-math-agents/pull/26307) | `RUNNING` |
+| [`oeis-a028576`](proofs/oeis-a028576/) | [A028576](https://oeis.org/A028576) | [#26264](https://github.com/lefttosolve2/open-math-agents/pull/26264) | `PASS` |
+| [`oeis-a218045`](proofs/oeis-a218045/) | [A218045](https://oeis.org/A218045) | [#26266](https://github.com/lefttosolve2/open-math-agents/pull/26266) | `PASS` |
+| [`oeis-a280258`](proofs/oeis-a280258/) | [A280258](https://oeis.org/A280258) | [#26272](https://github.com/lefttosolve2/open-math-agents/pull/26272) | `PASS` |
+| [`oeis-a116387`](proofs/oeis-a116387/) | [A116387](https://oeis.org/A116387) | [#26273](https://github.com/lefttosolve2/open-math-agents/pull/26273) | `PASS` |
+| [`oeis-a127275`](proofs/oeis-a127275/) | [A127275](https://oeis.org/A127275) | [#26277](https://github.com/lefttosolve2/open-math-agents/pull/26277) | `PASS` |
+| [`oeis-a132364`](proofs/oeis-a132364/) | [A132364](https://oeis.org/A132364) | [#26281](https://github.com/lefttosolve2/open-math-agents/pull/26281) | `PASS` |
+| [`oeis-a085387`](proofs/oeis-a085387/) | [A085387](https://oeis.org/A085387) | [#26284](https://github.com/lefttosolve2/open-math-agents/pull/26284) | `PASS` |
+| [`oeis-a116388`](proofs/oeis-a116388/) | [A116388](https://oeis.org/A116388) | [#26289](https://github.com/lefttosolve2/open-math-agents/pull/26289) | `PASS` |
+| [`oeis-a247170`](proofs/oeis-a247170/) | [A247170](https://oeis.org/A247170) | [#26292](https://github.com/lefttosolve2/open-math-agents/pull/26292) | `PASS` |
+| [`oeis-a135582`](proofs/oeis-a135582/) | [A135582](https://oeis.org/A135582) | [#26295](https://github.com/lefttosolve2/open-math-agents/pull/26295) | `PASS` |
+| [`oeis-a247471`](proofs/oeis-a247471/) | [A247471](https://oeis.org/A247471) | [#26299](https://github.com/lefttosolve2/open-math-agents/pull/26299) | `PASS` |
+| [`oeis-a278023`](proofs/oeis-a278023/) | [A278023](https://oeis.org/A278023) | [#26307](https://github.com/lefttosolve2/open-math-agents/pull/26307) | `PASS` |
 
 ## Standalone Palomar-Format Repositories
 

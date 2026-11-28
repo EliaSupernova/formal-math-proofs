@@ -1,7 +1,7 @@
 # A218045: Mathar's recurrence, corrected to n ≥ 5
 
 - **Source:** https://oeis.org/A218045
-- **Left to Solve PR:** https://github.com/lefttosolve2/open-math-agents/pull/26266 (`OPEN`, CI: `RUNNING`)
+- **Left to Solve PR:** https://github.com/lefttosolve2/open-math-agents/pull/26266 (`OPEN`, CI: `PASS`)
 - **Lean 4 Verification:** Kernel-checked with zero `sorry` and standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Files
