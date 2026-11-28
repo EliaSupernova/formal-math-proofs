@@ -45,6 +45,14 @@ PROOFS = [
         "kind": "OEIS recurrence (R. J. Mathar)",
         "summary": "Proves the order-3 recurrence for a(n) = n! [x^n] exp((1+x)^3 - 1) for all n >= 3 via the formal power-series chain rule.",
     },
+    {
+        "id": "oeis-a013302",
+        "title": "OEIS A013302 — Mathar's Double-Factorial Recurrences",
+        "source": "https://oeis.org/A013302",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25068",
+        "kind": "Open OEIS conjectures (R. J. Mathar, 2014)",
+        "summary": "Derives the closed form a(n+1) = n(2n+1)((2n-1)!!)^2 from the even exponential generating function (2-x^2)/(2*sqrt(1-x^2)) and proves both conjectured recurrences.",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova
