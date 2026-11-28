@@ -2,7 +2,7 @@
 
 - **Source:** https://oeis.org/A192989
 - **Category:** OEIS recurrence (R. J. Mathar)
-- **Left to Solve PR:** PENDING_PR (`OPEN`, CI: `LOCAL`)
+- **Left to Solve PR:** https://github.com/lefttosolve2/open-math-agents/pull/24997 (`OPEN`, CI: `RUNNING`)
 - **Lean 4 Verification:** Kernel-checked with zero `sorry` and standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Summary

@@ -12,7 +12,7 @@ Every proof in this repository is checked against the Lean 4 kernel with zero `s
 | [`oeis-a002867`](proofs/oeis-a002867/) | Open OEIS conjecture (R. J. Mathar, 2012) | [#24782](https://github.com/lefttosolve2/open-math-agents/pull/24782) | `PASS` |
 | [`oeis-a166078`](proofs/oeis-a166078/) | Open OEIS conjecture (R. J. Mathar, 2011) | [#24878](https://github.com/lefttosolve2/open-math-agents/pull/24878) | `PASS` |
 | [`oeis-a155051`](proofs/oeis-a155051/) | Open OEIS conjecture (R. J. Mathar, 2015) | [#24911](https://github.com/lefttosolve2/open-math-agents/pull/24911) | `PASS` |
-| [`oeis-a192989`](proofs/oeis-a192989/) | OEIS recurrence (R. J. Mathar) | PENDING_PR | `LOCAL` |
+| [`oeis-a192989`](proofs/oeis-a192989/) | OEIS recurrence (R. J. Mathar) | [#24997](https://github.com/lefttosolve2/open-math-agents/pull/24997) | `RUNNING` |
 
 ## Standalone Palomar-Format Repositories
 
