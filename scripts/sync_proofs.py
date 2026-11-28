@@ -77,6 +77,14 @@ PROOFS = [
         "kind": "Open OEIS conjecture (R. J. Mathar, 2014)",
         "summary": "Proves (n+3)a(n) + (-7n-10)a(n-1) + (7n-3)a(n-2) + (-n+2)a(n-3) = 0 for all n >= 3 via the formal power-series differential equation for ((x-1)*sqrt(x^2-6x+1) - x^2 - 4x + 1)/(8x^3).",
     },
+    {
+        "id": "oeis-a229004",
+        "title": "OEIS A229004 — Indices of Bell Numbers Divisible by 3",
+        "source": "https://oeis.org/A229004",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25253",
+        "kind": "Open OEIS conjectures (Colin Barker, 2014)",
+        "summary": "Proves Touchard's congruence mod 3 for Nat.bell, establishes period 13 with zero residues {4, 8, 9, 11}, and deduces both the order-5 recurrence and rational generating function.",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova
