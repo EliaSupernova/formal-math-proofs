@@ -69,6 +69,14 @@ PROOFS = [
         "kind": "Open OEIS conjectures (Colin Barker, 2018)",
         "summary": "Proves the order-2 recurrence a(n) = 5 a(n-1) + 6 a(n-2), rational generating function x(4+x)/((1+x)(1-6x)), and even/odd closed forms via a 2x2 transfer matrix over Fin 2 x Fin n arrays.",
     },
+    {
+        "id": "oeis-a239204",
+        "title": "OEIS A239204 — Mathar's D-Finite Recurrence",
+        "source": "https://oeis.org/A239204",
+        "pr": "https://github.com/lefttosolve2/open-math-agents/pull/25206",
+        "kind": "Open OEIS conjecture (R. J. Mathar, 2014)",
+        "summary": "Proves (n+3)a(n) + (-7n-10)a(n-1) + (7n-3)a(n-2) + (-n+2)a(n-3) = 0 for all n >= 3 via the formal power-series differential equation for ((x-1)*sqrt(x^2-6x+1) - x^2 - 4x + 1)/(8x^3).",
+    },
 ]
 
 # Query actual PR URLs from lefttosolve2/open-math-agents for EliaSupernova

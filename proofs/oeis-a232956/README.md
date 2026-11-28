@@ -2,7 +2,7 @@
 
 - **Source:** https://oeis.org/A232956
 - **Category:** Open OEIS conjectures (Colin Barker, 2018)
-- **Left to Solve PR:** https://github.com/lefttosolve2/open-math-agents/pull/25116 (`OPEN`, CI: `RUNNING`)
+- **Left to Solve PR:** https://github.com/lefttosolve2/open-math-agents/pull/25116 (`OPEN`, CI: `PASS`)
 - **Lean 4 Verification:** Kernel-checked with zero `sorry` and standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Summary
